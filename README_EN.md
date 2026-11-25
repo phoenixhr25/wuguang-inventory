@@ -20,7 +20,8 @@ The current version still requires users to enter the name and category manually
 
 - Take a photo or select multiple photos and confirm them one at a time;
 - Record name, major category, subcategory, quantity, unit price, colour, and storage location;
-- Filter by Clothing, Home, and Digital;
+- Filter by Clothing, Items, Digital, and Medicine;
+- Read supported barcodes or QR codes locally from medicine-package photos, then record a user-confirmed expiry month, strength, manufacturer, approval number, and batch;
 - Summarise item count and recorded purchase value;
 - Record individual item usage;
 - Navigate by four product areas: Inventory, How to Use, About It, and Data & Backup;
@@ -38,6 +39,7 @@ The current version still requires users to enter the name and category manually
 ## Current Limitations
 
 - AI image recognition is not connected yet;
+- Medicine scanning is not connected to a standard drug catalogue, does not confirm medicine identity automatically, and does not provide medication advice;
 - Outfit combinations are not professional styling advice;
 - Data and photos are stored only in the current browser's IndexedDB;
 - There is no automatic sync across devices or browsers;
