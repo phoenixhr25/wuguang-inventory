@@ -22,6 +22,7 @@ The current version still requires users to enter the name and category manually
 - Record name, major category, subcategory, quantity, unit price, colour, and storage location;
 - Filter by Clothing, Items, Digital, and Medicine;
 - Read supported barcodes or QR codes locally from medicine-package photos, then record a user-confirmed expiry month, strength, manufacturer, approval number, and batch;
+- Review the medicine cabinet by expiry window, record package opening, finishing, disposal and stock adjustments, and maintain an opt-in restock list with event history;
 - Summarise item count and recorded purchase value;
 - Record individual item usage;
 - Navigate by four product areas: Inventory, How to Use, About It, and Data & Backup;
